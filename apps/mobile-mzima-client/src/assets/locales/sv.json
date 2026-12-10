@@ -24,7 +24,7 @@
       "empty_long":"Longitud saknas",
       "location_instruction": "Sök efter en plats eller klicka på kartan där du vill placera markören.",
       "internal_task_instruction": "Den här uppgiften är endast avsedd för internt bruk. Användarna ser den inte när de skapar ett inlägg.",
-      "task_completed": "Uppgiften är slutförd.",
+      "task_completed": "Uppgiften är slutförd",
       "select_all": "Markera alla",
       "related_post_hint": "Observera att inlägg som du vill koppla till det här inlägget måste vara publicerade. Inlägg som är ”Under granskning” visas inte i sökresultaten.",
       "no_options": "Inga alternativ",
