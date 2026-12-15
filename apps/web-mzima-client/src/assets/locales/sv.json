@@ -34,7 +34,7 @@
     }
   },
   "app": {
-    "contact_email_address": "E-postadress för kontakt:",
+    "contact_email_address": "Kontaktens e-postadress:",
     "powered_by_ushahidi": "Drivs med Ushahidi.",
     "support": "Ushahidi-support",
     "by": "av",
@@ -42,7 +42,7 @@
     "submit": "Skicka",
     "anonymous": "Anonym",
     "submitting": "Skickar",
-    "submit_another": "Skicka och lägg till ett nytt",
+    "submit_another": "Skicka och lägg till ett till",
     "submit_response": "Skicka ett enkätsvar",
     "can_see_this": "kan se detta",
     "collection": "Samling",
@@ -66,7 +66,7 @@
     },
     "documentation": {
       "title": "Dokumentation",
-      "description": "Lär dig att konfigurera och hantera din Ushahidi-installation."
+      "description": "Lär dig att ställa in, konfigurera och hantera din Ushahidi-installation."
     },
     "donate": "Donera",
     "donation": "Donation",
