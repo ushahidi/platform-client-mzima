@@ -1845,7 +1845,7 @@
           "email": "e-postadress",
           "phone": "telefonnummer"
         },
-        "instructions": "Om du tar bort kontaktuppgiften kan du inte längre få aviseringar via den. Du kan välja en annan kontaktmetod nedan.",
+        "instructions": "Om du tar bort telefonnumret kan du inte längre få aviseringar till det. Du kan välja en annan kontaktmetod nedan.",
         "button": {
           "delete": "Ta bort",
           "cancel": "Avbryt"
@@ -1955,7 +1955,7 @@
       "leave_without_save": "Vill du lämna inlägget utan att spara?",
       "leave_confirm_message": "Om du fortsätter går alla ändringar förlorade",
       "leave_confirm": "Fortsätt utan att spara",
-      "unfinished_post_task": "Inlägget kan inte publiceras eftersom det har ofullständiga uppgifter",
+      "unfinished_post_task": "Inlägget kan inte publiceras eftersom det har uppgifter som inte är slutförda.",
       "posts_can_t_be_published": "Följande inlägg kan inte publiceras: {{titles}}",
       "post_not_found": "Inlägget hittades inte"
     },
@@ -1997,7 +1997,7 @@
       "are_you_sure_you_want_to_delete_user": "Är du säker på att du vill ta bort {{username}}?"
     },
     "video": {
-      "incorrect_url": "Den angivna URL-adressen, {{url}}, följer varken YouTubes eller Vimeos URL-format."
+      "incorrect_url": "Den angivna adressen {{url}} har varken YouTubes eller Vimeos URL-format."
     },
     "form": {
       "add_to_survey": "Lägg till i enkät",
