@@ -563,7 +563,7 @@
       "multi_number_error": "Av de {{total}} telefonnummer som du angav har {{bad}} problem. Korrigera telefonnumren nedan och fortsätt. Numren måste följa formateringsreglerna för det valda landet.",
       "one_number_error": "Av de {{total}} telefonnummer som du angav har {{bad}} problem. Korrigera telefonnumret nedan och fortsätt. Numren måste följa formateringsreglerna för det valda landet.",
       "multi_numbers_good": "De här {{good_numbers}} numren ser korrekta ut.",
-      "one_number_good": "Det här {{good_numbers}} numret ser korrekt ut.",
+      "one_number_good": "Det här numret ({{good_numbers}}) ser korrekt ut.",
       "question_error": "Du måste lägga till minst en fråga.",
       "phone_number_instructions": "Ange telefonnumren som du vill kontakta. Avgränsa varje telefonnummer med ett kommatecken.",
       "targeted_survey": "Riktad enkät",
