@@ -2900,9 +2900,9 @@
     "postAttributeRequired": "Attributet {{param1}} krävs",
     "taskAttributeRequired": "Attributet {{param1}} krävs innan steget {{param2}} kan slutföras",
     "emptyIdAndLocale": "Minst ett av id och locale måste anges",
-    "emptyParentWithLocale": "parent id måste anges när locale skickas",
+    "emptyParentWithLocale": "Överordnat id måste anges när locale skickas",
     "notAnArray": "Inläggsvärdena för {{param1}} måste vara en array",
-    "scalar": "Inläggsvärdena för {{param1}} måste vara av typen scalar",
+    "scalar": "Inläggsvärdena för {{param1}} måste vara skalärvärden",
     "doesTranslationExist": "Översättningen {{value}} för inlägget {{param2}} finns redan",
     "published_to": {
       "exists": "Rollen som du publicerar för, {{value}}, finns inte"
@@ -2922,8 +2922,8 @@
       "max_length": "Fältet {{param1}} får inte vara längre än :param2 tecken. Angivet värde: {{param2}}",
       "invalidForm": "Fältet {{param1}} har fel inläggstyp. Inläggs-id:{{param2}}",
       "numeric": "Fältet {{param1}} måste vara numeriskt. Angivet värde: {{param2}}",
-      "scalar": "Fältet {{param1}} måste vara av typen scalar. Angivet värde: {{param2}}",
-      "point": "Fältet {{param1}} måste vara en array med lat och lon",
+      "scalar": "Fältet {{param1}} måste vara ett skalärvärde. Angivet värde: {{param2}}",
+      "point": "Fältet {{param1}} måste vara en array med latitud och longitud",
       "lat": "Fältet {{param1}} måste innehålla en giltig latitud",
       "lon": "Fältet {{param1}} måste innehålla en giltig longitud",
       "url": "Fältet {{param1}} måste vara en URL. Angivet värde: {{param2}}",
