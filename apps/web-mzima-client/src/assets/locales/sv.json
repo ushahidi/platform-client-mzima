@@ -1386,7 +1386,7 @@
       "HDX": "Humanitarian Data Exchange",
       "please_enter_maintainer_id": "Ange ett förvaltar-ID",
       "please_enter_api_key": "Ange en API-nyckel",
-      "hdx_maintainer_id_min_length": "HDX-förvaltar-ID:t är för kort",
+      "hdx_maintainer_id_min_length": "Förvaltar-ID:t för HDX är för kort",
       "api_key_min_length": "API-nyckeln är för kort"
     },
     "webhooks": {
@@ -1415,7 +1415,7 @@
     "data_sources": {
       "choose_data_source": "Välj datakälla...",
       "type_of_data_source": "Typ av datakälla",
-      "provider_name": "Datakällan {{providerName}}?",
+      "provider_name": "Datakälla: {{providerName}}?",
       "do_you_really_want_to_disconnect": "Vill du verkligen koppla från datakällan?",
       "add_source": "Lägg till källa",
       "providers": {
@@ -1562,7 +1562,7 @@
     "deployment_name": "Installationens namn",
     "deployment_logo": "Installationens logotyp",
     "delete_logo": "Ta bort logotyp",
-    "map_default_baselayer": "Standardbaslager",
+    "map_default_baselayer": "Förvalt baslager",
     "map_location_precision": "Kartans precisionsnivå",
     "map_precise_to": "När platsdöljning är aktiverad för en enkät anges platser med följande precision: ",
     "map_clustering": "Gruppera närliggande inlägg",
