@@ -941,7 +941,7 @@
     "show_only_unknown_form": "Visa endast okänd enkät",
     "delete_post": "Ta bort inlägg",
     "delete_this_post": "Ta bort det här inlägget",
-    "delete_post_desc": "<strong>Om du tar bort det här inlägget</strong> tas även alla kommentarer till det bort. Fortsätt med försiktighet.",
+    "delete_post_desc": "<strong>Om du tar bort det här inlägget</strong> tas även alla kommentarer till inlägget bort. Fortsätt med försiktighet.",
     "read_more": "Läs mer",
     "post_actions": {
       "edit": "Redigera",
@@ -1052,7 +1052,7 @@
       "title": "Konversation med författaren",
       "associated_messages": "Visa meddelanden som hör till det här inlägget",
       "show_only_incoming": "Visa endast meddelanden från {{provider}} som ännu inte har tilldelats någon enkät ",
-      "imported_by": "{{messages}} importerades av den här installationen",
+      "imported_by": "Den här installationen importerade {{messages}}",
       "Twitter": "Twitter",
       "Email": "E-post",
       "SMS": "SMS",
@@ -1172,7 +1172,7 @@
     "delete_role_desc": "<strong>Om du tar bort den här rollen</strong> får alla användare som har tilldelats rollen standardbehörigheter. Fortsätt med försiktighet.",
     "everyone": "Alla",
     "just_you": "Endast du",
-    "only_me": "Endast jag"
+    "only_me": "Bara jag"
   },
   "webhook": {
     "add_webhook": "Lägg till webhook ",
