@@ -1078,7 +1078,7 @@
         "required": "Beskrivningen får inte vara tom"
       },
       "tags": {
-        "required": "Kategorier krävs"
+        "required": "Kategorier måste anges"
       },
       "values": {
         "required": "\"{{label}}\" är obligatoriskt",
@@ -1341,7 +1341,7 @@
       "import": "Importera",
       "import_desc": "Ladda upp enkätdata till installationen från en CSV-fil.",
       "user_settings": "Konfigurera HDX-API:et",
-      "user_settings_desc": "Konfigurera API:et så att taggade Ushahidi-data kan laddas upp till ditt konto på Humanitarian Data Exchange (HDX).",
+      "user_settings_desc": "Konfigurera API:et så att dina taggade Ushahidi-data kan laddas upp till ditt konto på Humanitarian Data Exchange (HDX).",
       "export": "Exportera data",
       "export_hxl": "Exportera och tagga data",
       "export_desc_hxl": "Exportera data som en CSV-fil eller tilldela data taggar och attribut och ladda upp dem direkt till ett konto på Humanitarian Data Exchange (HDX). Du kan även exportera dem som en taggad CSV-fil.",
@@ -1351,7 +1351,7 @@
       "roles": "Roller",
       "roles_desc": "Skapa och hantera användarnas olika behörigheter i installationen.",
       "categories": "Kategorier",
-      "categories_desc": "Skapa och hantera kategorier som inlägg kan placeras i för bättre organisation.",
+      "categories_desc": "Skapa och hantera kategorier för att organisera inläggen bättre.",
       "webhooks": "Webhookar",
       "webhooks_desc": "Skapa webhookar som skickar data från Ushahidi Platform till externa program när vissa händelser utlöses.",
       "plans": "Abonnemang",
