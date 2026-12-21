@@ -753,9 +753,9 @@
       "done": "Klar"
     },
     "donation": {
-      "thank_you_for_your_donation_start": "Webbmonetarisering är aktiverad på den här webbplatsen. Tack för din donation. Du har donerat",
+      "thank_you_for_your_donation_start": "Intäktsgenerering på webben är aktiverad på den här webbplatsen. Tack för din donation. Du har donerat",
       "thank_you_for_your_donation_end": "hittills",
-      "web_monetization_text": "Ushahidi-installationer har nu stöd för webbmonetarisering. Det är ett sätt att stödja webbplatser du tycker om utan annonser. Du behöver bara konfigurera webbläsaren. Klicka på länken nedan för att läsa om hur du kan donera.",
+      "web_monetization_text": "Ushahidi-installationer har nu stöd för intäktsgenerering på webben. Det är ett sätt att stödja webbplatser du tycker om utan annonsörer. Du behöver bara konfigurera webbläsaren. Klicka på länken nedan för att läsa om hur du kan donera.",
       "how_can_i_donate": "Hur kan jag donera?"
     }
   },
