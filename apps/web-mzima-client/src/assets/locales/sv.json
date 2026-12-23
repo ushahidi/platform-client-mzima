@@ -482,7 +482,7 @@
     "survey_field": "Enkätfält",
     "choose_survey_field": "Välj vad som ska tilldelas varje enkätfält",
     "choose_survey_field_desc": "Alla fält i enkäten visas nedan. Välj vilka data från {{datasource_type}} som ska användas för att fylla i respektive fält.",
-    "who_can_contribute_to_task": "Vem kan fylla i fälten i den här uppgiften?",
+    "who_can_contribute_to_task": "Vem kan fylla i fälten i den här uppgiften",
     "view_detail": "Detaljer",
     "no_options_for_this_field": "Det finns inga alternativ för fältet",
     "add_options_first": "Lägg först till alternativ",
@@ -1955,7 +1955,7 @@
       "leave_without_save": "Vill du lämna inlägget utan att spara?",
       "leave_confirm_message": "Om du fortsätter går alla ändringar förlorade",
       "leave_confirm": "Fortsätt utan att spara",
-      "unfinished_post_task": "Inlägget kan inte publiceras eftersom det har uppgifter som inte är slutförda.",
+      "unfinished_post_task": "Inlägget kan inte publiceras eftersom det har uppgifter som inte är slutförda",
       "posts_can_t_be_published": "Följande inlägg kan inte publiceras: {{titles}}",
       "post_not_found": "Inlägget hittades inte"
     },
