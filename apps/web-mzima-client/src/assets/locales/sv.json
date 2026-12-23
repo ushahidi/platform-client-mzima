@@ -1341,7 +1341,7 @@
       "import": "Importera",
       "import_desc": "Ladda upp enkätdata till installationen från en CSV-fil.",
       "user_settings": "Konfigurera HDX-API:et",
-      "user_settings_desc": "Konfigurera API:et så att dina taggade Ushahidi-data kan laddas upp till ditt konto på Humanitarian Data Exchange (HDX).",
+      "user_settings_desc": "Konfigurera API:et så att dina märkta Ushahidi-data kan laddas upp till ditt konto på Humanitarian Data Exchange (HDX).",
       "export": "Exportera data",
       "export_hxl": "Exportera och tagga data",
       "export_desc_hxl": "Exportera data som en CSV-fil eller tilldela data taggar och attribut och ladda upp dem direkt till ett konto på Humanitarian Data Exchange (HDX). Du kan även exportera dem som en taggad CSV-fil.",
