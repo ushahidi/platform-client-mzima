@@ -77,7 +77,7 @@
         "post_submitted_offline" : "Tack för ditt inlägg. Du får ett meddelande när anslutningen har återställts.",
         "posts_not_uploaded" : "<b>{{num_posts}} inlägg laddades inte upp!</b><br/>Inläggen kunde inte laddas upp på grund av en dålig internetanslutning eller för att du saknade internetanslutning. De laddas upp automatiskt så snart du åter har internetanslutning",
         "posts_uploading" : "<b>Laddar upp {{num_posts}} inlägg</b><br/>Dina inlägg laddas upp",
-        "posts_uploaded" : "<b>{{num_posts}} inlägg har laddats upp!</b><br/>Uppladdningen lyckades. Du hittar inläggen under ”Mina inlägg”."
+        "posts_uploaded" : "<b>{{num_posts}} inlägg har laddats upp!</b><br/>Uppladdningen lyckades. Du hittar inläggen under ”Mina inlägg”"
       }
     }
 }
