@@ -27,6 +27,7 @@ export class UsersComponent implements OnInit {
     offset: this.currentPage * 10,
     // created_before_by_id: '',
     order: 'asc',
+    sortBy: 'realname',
     q: '',
     page: 1,
   };
@@ -62,6 +63,7 @@ export class UsersComponent implements OnInit {
   public getUsers(event?: LazyLoadEvent) {
     this.currentPage = (event?.first ?? 0) / 10;
     this.params.order = event?.sortOrder === 1 ? 'asc' : 'desc' || 'asc';
+    this.params.sortBy = event?.sortField || 'realname';
     this.params.q = event?.globalFilter || '';
     this.params.page = this.currentPage + 1;
 
@@ -100,6 +102,7 @@ export class UsersComponent implements OnInit {
         this.getUsers({
           first: firstItem,
           sortOrder: this.params.order === 'asc' ? 1 : 0,
+          sortField: this.params.sortBy,
           globalFilter: this.params.q,
         });
         this.selectedUsers = [];

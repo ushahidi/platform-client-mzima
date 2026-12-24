@@ -29,6 +29,7 @@ export interface GeoJsonFilter {
   order_unlocked_on_top?: boolean;
   include_unstructured_posts?: boolean;
   orderby?: string;
+  sortBy?: string;
   set?: string;
   reactToFilters?: boolean;
   date_after?: Date | string;
