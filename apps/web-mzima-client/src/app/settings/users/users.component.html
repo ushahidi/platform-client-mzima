@@ -51,15 +51,15 @@
                 *ngIf="isShowActions"
               ></p-tableHeaderCheckbox>
             </th>
-            <th pSortableColumn="realname" style="min-width: 14rem">
+            <th pSortableColumn="realname" style="min-width: 14rem" [attr.data-qa]="'th-name'">
               {{ 'user.name' | translate }}
               <p-sortIcon field="realname"></p-sortIcon>
             </th>
-            <th pSortableColumn="role" style="min-width: 14rem">
+            <th pSortableColumn="role" style="min-width: 14rem" [attr.data-qa]="'th-role'">
               {{ 'user.role' | translate }}
               <p-sortIcon field="role"></p-sortIcon>
             </th>
-            <th pSortableColumn="email" style="min-width: 14rem">
+            <th pSortableColumn="email" style="min-width: 14rem" [attr.data-qa]="'th-email'">
               {{ 'user.email' | translate }}
               <p-sortIcon field="email"></p-sortIcon>
             </th>
@@ -87,7 +87,7 @@
                 <span class="image-text">{{ user.realname }}</span>
               </div>
             </td>
-            <td [routerLink]="['update', user.id]">
+            <td [routerLink]="['update', user.id]" [attr.data-qa]="'user-role'">
               <span class="p-column-title">{{ 'user.role' | translate }}</span>
               {{ user.role }}
             </td>

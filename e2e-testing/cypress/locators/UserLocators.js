@@ -17,7 +17,11 @@ const UserLocators = {
   deleteUserCancelBtn: '[data-qa="btn-confirm-cancel"]',
   deleteUserConfirmBtn: '[data-qa="btn-confirm-delete"]',
   userData: '[data-qa="user-row"]',
-  userEmail: '[data-qa="user-email"]'
+  userEmail: '[data-qa="user-email"]',
+  userRole: '[data-qa="user-role"]',
+  nameHeader: '[data-qa="th-name"]',
+  roleHeader: '[data-qa="th-role"]',
+  emailHeader: '[data-qa="th-email"]',
 };
 
 export default UserLocators;

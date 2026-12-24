@@ -50,6 +50,52 @@ class UserFunctions {
 
   }
 
+  // Clicks a column header and checks that the users list is requested
+  // and shown in the expected order for that column.
+  sort_users_steps(header, column, sortBy, order) {
+    cy.intercept('GET', '**/api/v5/users?*').as('getUsers');
+    cy.get(header).click();
+    cy.wait('@getUsers')
+      .its('request.url')
+      .then((url) => {
+        const params = new URL(url).searchParams;
+        expect(params.get('sortBy')).to.equal(sortBy);
+        expect(params.get('order')).to.equal(order);
+      });
+    this.verify_column_sorted(column, order);
+  }
+
+  verify_column_sorted(column, order) {
+    // Look only inside the table rows: the account menu also uses data-qa="user-email"
+    const cells = `${UserLocators.userData} ${column}`;
+    cy.get(cells).should('have.length.gte', 2);
+    cy.get(cells).then(($cells) => {
+      // Each cell also holds a hidden column title, so read only the cell's own text
+      const values = [...$cells].map((cell) =>
+        [...cell.childNodes]
+          .filter((node) => node.nodeType === Node.TEXT_NODE)
+          .map((node) => node.textContent)
+          .join('')
+          .trim(),
+      );
+      const sorted = [...values].sort((a, b) => a.localeCompare(b, 'en', { sensitivity: 'base' }));
+      if (order === 'desc') sorted.reverse();
+      expect(values).to.deep.equal(sorted);
+    });
+  }
+
+  sort_users_by_role() {
+    this.open_user_page_steps();
+    this.sort_users_steps(UserLocators.roleHeader, UserLocators.userRole, 'role', 'asc');
+    this.sort_users_steps(UserLocators.roleHeader, UserLocators.userRole, 'role', 'desc');
+  }
+
+  sort_users_by_email() {
+    this.open_user_page_steps();
+    this.sort_users_steps(UserLocators.emailHeader, UserLocators.userEmail, 'email', 'asc');
+    this.sort_users_steps(UserLocators.emailHeader, UserLocators.userEmail, 'email', 'desc');
+  }
+
   add_user() {
     this.open_user_page_steps();
     this.add_user_steps('Auto User', 'automateduser@ushahidi.com', Cypress.env('ush_user_pwd'));
