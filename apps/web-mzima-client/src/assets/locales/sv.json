@@ -25,7 +25,7 @@
     },
     "settings": {
       "title": "Inställningar",
-      "content": "<p>Du kan ändra installationen under Inställningar. Där kan du hantera enkäter, datakällor, import och donationer.</p><p>Du kan även exportera data, skapa kategorier, hantera användarbehörigheter och mycket mer!</p>"
+      "content": "<p>Du kan ändra installationen under Inställningar. Där kan du hantera enkäter, datakällor, import och donationer.</p><p>Du kan också exportera data, skapa kategorier, hantera användarbehörigheter och mycket mer!</p>"
     },
     "final_step": {
       "desc_1": "Vad roligt! Nu känner du till de viktigaste funktionerna och kan börja använda Ushahidi-plattformen.",
