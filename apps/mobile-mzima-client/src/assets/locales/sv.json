@@ -26,7 +26,7 @@
       "internal_task_instruction": "Den här uppgiften är endast avsedd för internt bruk. Användarna ser den inte när de skapar ett inlägg.",
       "task_completed": "Uppgiften är slutförd",
       "select_all": "Markera alla",
-      "related_post_hint": "Observera att inläggen som du vill koppla till det här inlägget måste vara publicerade. Inlägg som är ”Under granskning” visas inte i sökresultaten",
+      "related_post_hint": "Observera att inläggen du vill länka till måste vara publicerade. Inlägg med statusen ”Under granskning” visas inte i sökresultaten",
       "no_options": "Inga alternativ",
       "submit":"Skicka",
       "published":"Publicerad",
@@ -72,7 +72,7 @@
       "loading":"Hämtar data …",
       "emtpy_field_error": "Fältet får inte vara tomt",
       "info" : {
-        "auth_not_online" : "Tyvärr, du saknar internetanslutning. Kontrollera internetanslutningen",
+        "auth_not_online" : "Tyvärr är du frånkopplad … Kontrollera internetanslutningen",
         "post_submitted_online" : "Tack för ditt inlägg. Det granskas av vårt team och visas snart på plattformen.",
         "post_submitted_offline" : "Tack för ditt inlägg. Du får ett meddelande när anslutningen har återställts.",
         "posts_not_uploaded" : "<b>{{num_posts}} inlägg laddades inte upp!</b><br/>Inläggen kunde inte laddas upp på grund av en dålig internetanslutning eller för att du saknade internetanslutning. De laddas upp automatiskt så snart du åter har internetanslutning",
